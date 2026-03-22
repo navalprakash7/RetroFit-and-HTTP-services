@@ -28,3 +28,13 @@
 * **Retrofit** is a third-party library that helps an app communicate with APIs.
 * **API (Application Programming Interface)** allows applications to communicate with a server.
 * **Endpoint** is a specific URL inside an API where requests like **GET or POST** are sent.
+
+---
+
+1. **@Query** — to filter/search data
+   * Used when you don’t want all data, only specific
+2. **@QueryMap** — to send many filters
+   * Used when you have multiple conditions
+3. **@Header** — to send important hidden data (not part of JSON body)
+   * Used for things like login token, API key, user identity
+4. **@Headers** — to send multiple fixed instructions (not part of JSON body)
